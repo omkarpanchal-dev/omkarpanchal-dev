@@ -1,6 +1,5 @@
 <div align="center">
  
-<img src="assets/coder.gif" width="100%" alt="Pixel art coder working at night" />
  
 # Omkar Panchal
 **Aspiring Java Full Stack Developer** · Pune, Maharashtra, India
