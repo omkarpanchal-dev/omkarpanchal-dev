@@ -13,7 +13,7 @@ Passionate about building practical web applications and solving real-world prob
 </div>
 
 <div align="center">
-  <img src="assets/coder.gif" width="400" alt="My GIF" />
+  <img src="assets/coder.gif" width="100%" alt="Pixel art coder working at night" />
 </div>
  
 ### 🎮 Player Profile
