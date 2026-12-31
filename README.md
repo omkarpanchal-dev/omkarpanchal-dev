@@ -34,6 +34,13 @@ Passionate about building practical web applications and solving real-world prob
 | Backend | <img src="https://skillicons.dev/icons?i=nodejs,express,spring,hibernate" height="40" alt="Node.js, Express, Spring Boot and Hibernate (learning)" /> |
 | Database | <img src="https://skillicons.dev/icons?i=mongodb,mysql" height="40" alt="MongoDB, MySQL" /> |
 | Tools | <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,idea" height="40" alt="Git, GitHub, Postman, VS Code, IntelliJ IDEA" /> |
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omkarpanchal-dev/omkarpanchal-dev/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/omkarpanchal-dev/omkarpanchal-dev/output/snake.svg" alt="Contribution snake" />
+  </picture>
+</div>
  
 ### ⚔️ Quests
  
@@ -47,9 +54,4 @@ Passionate about building practical web applications and solving real-world prob
  
 ### 🐍 Bonus Level
  
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/109om/109om/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/109om/109om/output/snake.svg" alt="Contribution snake" />
-</picture>
-</div>
+
