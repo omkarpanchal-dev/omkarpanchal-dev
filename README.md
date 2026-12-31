@@ -11,6 +11,10 @@ Passionate about building practical web applications and solving real-world prob
 [![GitHub](https://img.shields.io/badge/GitHub-1A1B3A?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/109om)
  
 </div>
+
+<div align="center">
+  <img src="assets/coder.gif" width="400" alt="My GIF" />
+</div>
  
 ### 🎮 Player Profile
  
